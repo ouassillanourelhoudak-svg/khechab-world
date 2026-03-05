@@ -1,0 +1,96 @@
+body{
+background:red;
+}
+body{
+margin:0;
+font-family:Georgia, serif;
+text-align:center;
+}
+
+
+/* ALL PAGES STRUCTURE */
+
+#landing,
+#formPage,
+#game,
+#result{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+
+/* PAGE COLORS */
+
+#landing{
+background:#ffd6e7;
+color:#7a0066;
+}
+
+#formPage{
+background:#f48fb1;
+color:#7a0066;
+display:none;
+}
+
+#game{
+background:purple;
+color:white;
+display:none;
+}
+
+#result{
+background:black;
+color:white;
+display:none;
+font-size:40px;
+}
+
+
+/* TEXT */
+
+#landing h1{
+font-size:50px;
+}
+
+.author{
+font-size:20px;
+margin-bottom:30px;
+}
+
+
+/* BUTTONS */
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:10px;
+}
+
+
+/* INPUT */
+
+input{
+padding:10px;
+margin:10px;
+border-radius:8px;
+border:1px solid #ccc;
+}
+
+
+/* COLOR BUTTONS */
+
+.red{
+background:red;
+color:white;
+}
+
+.blue{
+background:blue;
+color:white;
+}

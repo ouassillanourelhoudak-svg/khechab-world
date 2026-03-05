@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khechab World</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+
+<div id="landing">
+
+<h1>Welcome to Khechab World</h1>
+<p class="author">Par Khechab Ouassilla</p>
+
+<button onclick="showForm()">S'inscrire</button>
+
+</div>
+
+
+<!-- PAGE 2 -->
+
+<div id="formPage">
+
+<h2>Insérez vos informations</h2>
+
+<input type="text" placeholder="Nom"><br>
+<input type="text" placeholder="Prénom"><br>
+<input type="email" placeholder="Email"><br>
+
+<button onclick="startGame()">Valider mon inscription</button>
+
+</div>
+
+
+<!-- PAGE 3 -->
+
+<div id="game">
+
+<h1>مرحبا</h1>
+<p>اختر لونا</p>
+
+<div class="choices">
+
+<button class="red" onclick="chooseRed()">أحمر</button>
+<button class="blue" onclick="chooseBlue()">أزرق</button>
+
+</div>
+
+</div>
+
+
+<!-- PAGE 4 -->
+
+<div id="result">
+
+<h1 id="resultText"></h1>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
